@@ -1,12 +1,17 @@
 # 🏛️ Museu Nacional — Site Institucional
 
 Projeto de site institucional desenvolvido para o **Museu Nacional (UFRJ)**, a mais antiga instituição científica do Brasil. O objetivo é apresentar o museu, suas exposições, localização e facilitar o agendamento de visitas.
+<div align="center">
+  
+  <img src="https://github.com/user-attachments/assets/420d8d22-b346-45dc-a540-1df03f103b6e" height="100" width="100"> 
+  <img src="https://github.com/user-attachments/assets/7f7aee3b-10d5-42ee-8c52-3df32472120a" height="100" width="100"> 
+ 
+</div>
 
----
 
 ## 📸 Preview
+<img width="1152" height="648" alt="Image" src="https://github.com/user-attachments/assets/e11e6ea5-93ff-42a5-b652-66e36f142f54" />
 
----
 
 ## ✨ Funcionalidades
 
@@ -21,7 +26,7 @@ Projeto de site institucional desenvolvido para o **Museu Nacional (UFRJ)**, a m
 - **Galeria de fotos** — Grade com imagens do acervo e ambientes do museu
 - **Rodapé** — Navegação secundária e créditos
 
----
+
 
 ## 🛠️ Tecnologias Utilizadas
 
@@ -29,7 +34,7 @@ Projeto de site institucional desenvolvido para o **Museu Nacional (UFRJ)**, a m
 - **CSS3** — Layout com `float`, estilos customizados e background images
 - **Normalize.css v8.0.0** — Padronização de estilos entre navegadores
 
----
+
 
 ## 🚀 Como Executar
 
@@ -39,7 +44,7 @@ Projeto de site institucional desenvolvido para o **Museu Nacional (UFRJ)**, a m
    ```
 2. Abra o arquivo `index.html` diretamente no navegador — não é necessário servidor ou instalação de dependências.
 
----
+
 
 ## 📌 Observações
 
@@ -47,7 +52,7 @@ Projeto de site institucional desenvolvido para o **Museu Nacional (UFRJ)**, a m
 - As imagens devem estar na pasta `img/` para que o site funcione corretamente.
 - O projeto utiliza iframes externos (YouTube e Google Maps), portanto requer conexão com a internet para exibir esses conteúdos.
 
----
+
 
 ## 📜 Licença
 
